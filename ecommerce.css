@@ -1,0 +1,29 @@
+.navbar{
+    background-color: pink;
+}
+.navbar-light .nav-item .nav-link{
+    color: green;
+}
+#home{
+    margin-top: 0px;
+    background-image: url('https://t4.ftcdn.net/jpg/08/55/27/83/360_F_855278347_PA26pZo4tg2SYth48zaKzrjbB2FL1M3B.jpg');
+    height: 90vh;
+    width: 90;
+    background-size: cover;
+    background-position: center;
+}
+.heading{
+    color: white;
+    font-size: 50px;
+    text-shadow: 2px 0px 2px white;
+}
+.fruits{
+    aspect-ratio: 3/2;
+}
+
+.pro{
+     aspect-ratio: 3/3;
+}
+#footer{
+    background-color: pink;
+}
